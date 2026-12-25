@@ -1,0 +1,33 @@
+{
+"meta":{"version":"4.0","checkedAt":"2026-12-25","timezone":"UTC+8",
+"note":"時間以伺服器時間 UTC+8（台港澳／東南亞伺服器）顯示。標示「時間待核」的項目只查到第三方整理，請以遊戲內公告為準。星聲數除註明外來自第三方整理。",
+"sources":{
+"official":{"name":"官方：4.0 版本內容說明","url":"https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052"},
+"banner":{"name":"官方：4.0 活動喚取第一階段","url":"https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010"},
+"kaption":{"name":"Kaption：4.0 events","url":"https://kaption.one/news/wuthering-waves-4-0-everything-announced/"},
+"tooltip":{"name":"Tooltip.gg：Event Calendar","url":"https://tooltip.gg/wuthering-waves/calendar/"}}},
+"events":[
+{"id":"40-dice","name":"方塊對決・命運博弈","category":"event","start":"2026-12-22T11:00+08:00","end":"2027-02-01T11:59+08:00","astrite":1200,"cond":"聯覺等級 14，抵達布法羅山脈區域","trust":"official","source":"official"},
+{"id":"40-invite","name":"新聯邦・啟幕邀約","category":"story","start":"2026-12-22T11:00+08:00","end":"2027-02-01T11:59+08:00","astrite":300,"cond":"限時內推進第五章・第一幕","trust":"third","source":"kaption","note":"活動與星聲 300 為官方公告；截止時間只有第三方資料"},
+{"id":"40-login7","name":"曠野贈禮（七日簽到）","category":"login","start":"2026-12-22T11:00+08:00","end":"2027-02-01T03:59+08:00","reward":"浮金波紋 ×5、喚聲渦紋 ×5","cond":"聯覺等級 8，登入 7 天","trust":"official","source":"official"},
+{"id":"40-mail","name":"特別郵件「去見證吧，新聯邦的明日」","category":"login","start":"2026-12-22T11:00+08:00","end":"2027-02-01T03:59+08:00","reward":"浮金波紋 ×10、結晶溶劑 ×10","cond":"聯覺等級 2 並解鎖郵件","trust":"third","source":"kaption","note":"官方只寫「至下個版本更新維護前」，日期為第三方資料"},
+{"id":"40-matrix","name":"終焉矩陣：第三挑戰週期首期","category":"endgame","start":"2026-12-29T04:00+08:00","end":"2027-02-02T03:59+08:00","astrite":400,"trust":"third","source":"tooltip","note":"官方只公布週期為 4.0～4.4；首期起訖為第三方資料，結束時刻以 04:00 換日推定"},
+{"id":"40-photo","name":"昔影尋蹤","category":"event","start":"2026-12-31T04:00+08:00","end":"2027-01-14T03:59+08:00","astrite":400,"cond":"聯覺等級 8，抵達舊伊甸","trust":"official","source":"official"},
+{"id":"40-double-sim","name":"模擬／凝素領域雙倍掉落","category":"farm","start":"2027-01-07T04:00+08:00","end":"2027-01-14T03:59+08:00","cond":"聯覺等級 14","trust":"third","source":"kaption","note":"英文名 Bountiful Crescendo，繁中名待核"},
+{"id":"40-banner1","name":"角色喚取第一階段：安娜／愛彌斯／莫寧","category":"banner","start":"2026-12-22T11:00+08:00","end":"2027-01-14T09:59+08:00","trust":"official","source":"banner","note":"官方公告確認愛彌斯與莫寧；安娜的截止時間為第三方資料，日期相同"},
+{"id":"40-banner2","name":"角色喚取第二階段：露希爾／清宵／達妮婭","category":"banner","start":"2027-01-14T10:00+08:00","end":"2027-02-01T11:59+08:00","trust":"third","source":"kaption"},
+{"id":"40-collab","name":"聯動喚取返場：露西／蕾貝卡","category":"banner","start":"2026-12-22T11:00+08:00","end":"2027-02-01T11:59+08:00","trust":"third","source":"kaption"},
+{"id":"40-dream","name":"殼中之夢（限時簽到）","category":"login","start":"2027-01-14T10:00+08:00","end":"2027-02-01T03:59+08:00","astrite":800,"cond":"聯覺等級 8，每日登入","trust":"official","source":"official"},
+{"id":"40-mecha","name":"戰域交鋒","category":"event","start":"2027-01-14T10:00+08:00","end":"2027-02-01T03:59+08:00","astrite":500,"cond":"聯覺等級 14，取得隧鎧","trust":"official","source":"official"},
+{"id":"40-explore","name":"踏潮探歷・布法羅山脈","category":"event","start":"2027-01-21T04:00+08:00","end":"2027-02-01T03:59+08:00","astrite":400,"cond":"聯覺等級 14","trust":"official","source":"official"},
+{"id":"40-double-tacet","name":"無音區雙倍掉落","category":"farm","start":"2027-01-25T04:00+08:00","end":"2027-02-01T03:59+08:00","cond":"聯覺等級 19","trust":"third","source":"kaption","note":"英文名 Chord Cleansing，繁中名待核"},
+{"id":"tower-1207","name":"逆境深塔（本期）","category":"endgame","start":"2026-12-07T04:00+08:00","end":"2027-01-04T03:59+08:00","trust":"third","source":"tooltip","note":"來源只有日期，時刻以 04:00 換日推定"},
+{"id":"tower-0104","name":"逆境深塔（下一期）","category":"endgame","start":"2027-01-04T04:00+08:00","end":"2027-02-01T03:59+08:00","trust":"third","source":"tooltip","note":"來源只有日期，時刻以 04:00 換日推定"},
+{"id":"wastes-1221","name":"冥歌海墟（本期）","category":"endgame","start":"2026-12-21T04:00+08:00","end":"2027-01-18T03:59+08:00","trust":"third","source":"tooltip","note":"來源只有日期，時刻以 04:00 換日推定"},
+{"id":"wastes-0118","name":"冥歌海墟（下一期）","category":"endgame","start":"2027-01-18T04:00+08:00","end":"2027-02-15T03:59+08:00","trust":"third","source":"tooltip","note":"來源只有日期，時刻以 04:00 換日推定"},
+{"id":"40-main5-1","name":"潮汐任務 第五章・第一幕「鏽骨的輓歌」","category":"story","start":"2026-12-22T11:00+08:00","end":null,"cond":"完成第四章・第五幕，或使用先行體驗","trust":"official","source":"official"},
+{"id":"40-calcharo","name":"奇譚任務「風沙散於荒野」","category":"story","start":"2027-01-14T10:00+08:00","end":null,"reward":"4 星武器「舊齒」","cond":"第五章・第一幕進行到「協助安娜進行第二次競拍」","trust":"official","source":"official"},
+{"id":"40-goldrush","name":"布法羅淘金記","category":"event","start":"2026-12-22T11:00+08:00","end":null,"astrite":500,"trust":"official","source":"official"},
+{"id":"40-scars","name":"新邦舊痕","category":"event","start":"2026-12-22T11:00+08:00","end":null,"astrite":210,"trust":"official","source":"official"},
+{"id":"40-mechprime","name":"鎧影躍升","category":"event","start":"2026-12-22T11:00+08:00","end":null,"astrite":300,"trust":"official","source":"official"}
+]}
